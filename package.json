@@ -3,6 +3,7 @@
   "version": "2.1.2",
   "description": "Simple markdown editor for textareas",
   "main": "build/editor.js",
+  "types": "index.d.ts",
   "scripts": {
     "build": "babel -d build src",
     "start": "parcel example/index.html -p 3000 -d example/build --open --no-cache",
@@ -57,6 +58,7 @@
     "testEnvironment": "jsdom"
   },
   "files": [
-    "build"
+    "build",
+    "index.d.ts"
   ]
 }
